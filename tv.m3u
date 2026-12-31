@@ -1,0 +1,27 @@
+#EXTM3U
+# IPTV One demo playlist for app review. Freely licensed and public domain content only.
+# Big Buck Bunny, Sintel, Tears of Steel, Elephants Dream, Caminandes: (c) Blender Foundation, CC BY (blender.org). Covers are cropped stills with title added.
+#EXTINF:-1 tvg-id="demo1" group-title="EN - Demo Channels",Demo Channel 1
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo2" group-title="EN - Demo Channels",Demo Channel 2
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="demo3" group-title="EN - Demo Channels",Live Test Signal
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-logo="https://iliasak91.github.io/iptv-one-demo/covers/big-buck-bunny.jpg" group-title="EN - Open Movies",Big Buck Bunny (2008)
+https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4
+#EXTINF:-1 tvg-logo="https://iliasak91.github.io/iptv-one-demo/covers/sintel.jpg" group-title="EN - Open Movies",Sintel (2010)
+https://archive.org/download/Sintel/sintel-2048-stereo.mp4
+#EXTINF:-1 tvg-logo="https://iliasak91.github.io/iptv-one-demo/covers/tears-of-steel.jpg" group-title="EN - Open Movies",Tears of Steel (2012)
+https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4
+#EXTINF:-1 tvg-logo="https://iliasak91.github.io/iptv-one-demo/covers/elephants-dream.jpg" group-title="EN - Open Movies",Elephants Dream (2006)
+https://archive.org/download/ElephantsDream/ed_hd.mp4
+#EXTINF:-1 tvg-logo="https://iliasak91.github.io/iptv-one-demo/covers/nosferatu.jpg" group-title="EN - Classic Movies",Nosferatu (1922)
+https://archive.org/download/publicmovies212/Nosferatu.mp4
+#EXTINF:-1 tvg-logo="https://iliasak91.github.io/iptv-one-demo/covers/house-on-haunted-hill.jpg" group-title="EN - Classic Movies",House on Haunted Hill (1959)
+https://archive.org/download/The_House_On_Haunted_Hill/The_House_On_Haunted_Hill.mp4
+#EXTINF:-1 tvg-logo="https://iliasak91.github.io/iptv-one-demo/covers/caminandes.jpg" group-title="EN - Animated Series" season-number="1" episode-number="1",Caminandes S01E01 Llama Drama
+https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4
+#EXTINF:-1 tvg-logo="https://iliasak91.github.io/iptv-one-demo/covers/caminandes.jpg" group-title="EN - Animated Series" season-number="1" episode-number="2",Caminandes S01E02 Gran Dillama
+https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4
+#EXTINF:-1 tvg-logo="https://iliasak91.github.io/iptv-one-demo/covers/caminandes.jpg" group-title="EN - Animated Series" season-number="1" episode-number="3",Caminandes S01E03 Llamigos
+https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4
